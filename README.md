@@ -89,3 +89,67 @@ Line coverage 97.4%, Branch coverage 96.7%
 - results/cov-pynguin.json
 - results/coverage-pynguin.txt
 
+
+## 5. Хэсэг B — Hypothesis
+
+### 5.1. Property-based testing
+
+Нийт 14 шинж чанарын тест бичсэн.
+
+Ашигласан шинж чанарын төрлүүд:
+
+- Output set
+- Range
+- Monotonicity
+- Metamorphic property
+- Invariant
+- Error contract
+
+total_score функцийн таван талбарын доод
+болон дээд хязгаарыг тус тусад нь шалгасан.
+Нэг талбарт буруу утга өгөх үед бусад
+талбаруудад зөв утга өгсөн.
+
+### 5.2. B1 — Туршилтын үр дүн
+
+| Үзүүлэлт | Үр дүн |
+|---|---|
+| Нийт тест | 14 |
+| Passed | 13 |
+| Failed | 1 |
+| Хугацаа | 2.44 секунд |
+| Нуугдсан алдаа | Илрүүлсэн |
+| Алдаа илрүүлсэн тест | test_invalid_lab |
+
+### 5.3. Shrinking болон сөрөг жишээ
+
+Hypothesis-ийн олсон сөрөг жишээ:
+
+    att = 0
+    lab = 41
+    quiz1 = 0
+    quiz2 = 0
+    exam = 0
+
+Спецификацийн дагуу lab нь 0-40 хооронд
+байх ёстой.
+
+Expected: ValueError
+Actual: DID NOT RAISE ValueError
+
+Hypothesis нь lab=41 гэсэн хялбар
+сөрөг жишээ олсон.
+
+Энэ нь лабораторийн онооны дээд хязгаарын
+шалгалт алдаатай байгааг харуулж байна.
+
+Pynguin өндөр coverage гаргасан боловч
+нуугдсан алдааг илрүүлээгүй.
+Hypothesis нь спецификацид суурилсан
+шинж чанараар уг алдааг илрүүлсэн.
+
+### 5.4. Туршилтын нотолгоо
+
+- results/hypothesis-initial.txt
+- results/hypothesis-bug.txt
+

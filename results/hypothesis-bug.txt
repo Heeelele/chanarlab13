@@ -1,0 +1,70 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-8.4.2, pluggy-1.7.0 -- /home/tuguldur/Lab13/lab13-autogen/venv/bin/python3
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /home/tuguldur/Lab13/lab13-autogen
+configfile: pyproject.toml
+plugins: platformdirs-4.15.1, cov-7.1.0, hypothesis-6.170.36
+collecting ... collected 14 items
+
+tests_hypothesis/test_properties.py::test_letter_grade_in_valid_set PASSED [  7%]
+tests_hypothesis/test_properties.py::test_gpa_range PASSED               [ 14%]
+tests_hypothesis/test_properties.py::test_letter_grade_monotonic PASSED  [ 21%]
+tests_hypothesis/test_properties.py::test_gpa_order_independent PASSED   [ 28%]
+tests_hypothesis/test_properties.py::test_scholarship_with_violation PASSED [ 35%]
+tests_hypothesis/test_properties.py::test_scholarship_valid_set PASSED   [ 42%]
+tests_hypothesis/test_properties.py::test_total_score_range PASSED       [ 50%]
+tests_hypothesis/test_properties.py::test_invalid_letter_grade PASSED    [ 57%]
+tests_hypothesis/test_properties.py::test_empty_gpa PASSED               [ 64%]
+tests_hypothesis/test_properties.py::test_invalid_att PASSED             [ 71%]
+tests_hypothesis/test_properties.py::test_invalid_lab FAILED             [ 78%]
+tests_hypothesis/test_properties.py::test_invalid_quiz1 PASSED           [ 85%]
+tests_hypothesis/test_properties.py::test_invalid_quiz2 PASSED           [ 92%]
+tests_hypothesis/test_properties.py::test_invalid_exam PASSED            [100%]
+
+=================================== FAILURES ===================================
+_______________________________ test_invalid_lab _______________________________
+
+    @given(
+>       att=st.integers(0, 10),
+                   ^^^
+        lab=invalid_values(40),
+        quiz1=st.integers(0, 10),
+        quiz2=st.integers(0, 10),
+        exam=st.integers(0, 30)
+    )
+
+tests_hypothesis/test_properties.py:121: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+att = 0, lab = 41, quiz1 = 0, quiz2 = 0, exam = 0
+
+    @given(
+        att=st.integers(0, 10),
+        lab=invalid_values(40),
+        quiz1=st.integers(0, 10),
+        quiz2=st.integers(0, 10),
+        exam=st.integers(0, 30)
+    )
+    def test_invalid_lab(att, lab, quiz1, quiz2, exam):
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+E       Failing test case: test_invalid_lab(
+E           # The test always failed when commented parts were varied together.
+E           att=0,  # or any other generated value
+E           lab=41,
+E           quiz1=0,  # or any other generated value
+E           quiz2=0,  # or any other generated value
+E           exam=0,  # or any other generated value
+E       )
+E       Explanation:
+E           These lines were always and only run by failing test cases:
+E               /home/tuguldur/Lab13/lab13-autogen/calc.py:64
+
+tests_hypothesis/test_properties.py:128: Failed
+================================== Hypothesis ==================================
+`git apply .hypothesis/patches/2026-12-15--393aa6ba.patch` to add failing test cases to your code.
+=========================== short test summary info ============================
+FAILED tests_hypothesis/test_properties.py::test_invalid_lab - Failed: DID NO...
+========================= 1 failed, 13 passed in 2.44s =========================
