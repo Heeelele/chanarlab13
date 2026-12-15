@@ -280,3 +280,90 @@ ChatGPT нь өмнөх Hypothesis туршилтын
 - results/cov-ai1-after.json
 - results/coverage-ai1-after.txt
 
+
+## 7. AI2 — Google Gemini
+
+### 7.1. Зорилго
+
+Google Gemini ашиглан calc.py модулийн спецификацид
+суурилсан pytest тестүүдийг автоматаар үүсгэж,
+ChatGPT болон бусад автомат тестийн аргуудтай харьцуулах.
+
+### 7.2. Анхны тестийн үр дүн
+
+- Нийт тест: 80
+- Passed: 77
+- Failed: 3
+- Line coverage: 100.0% (39/39)
+- Branch coverage: 100.0% (30/30)
+- Missing lines: байхгүй
+- Missing branches: байхгүй
+- Ажилласан хугацаа: 0.38 секунд
+
+### 7.3. Алдааны ангилал
+
+| Тест | Алдаа | Ангилал | Авсан арга хэмжээ |
+|---|---|---|---|
+| test_normal_and_boundary_gpa[scores6-expected6] | 15/6 гэсэн буруу expected утга | AI-ийн алдаа | 14/6 болгож зассан |
+| test_out_of_range_component_raises_value_error[0-40.01-5-5-15] | ValueError үүсээгүй, тестийн 160-р мөр | Програмын алдаа | Strict xfail |
+| test_out_of_range_component_raises_value_error[10-50-10-10-30] | ValueError үүсээгүй, тестийн 160-р мөр | Програмын алдаа | Strict xfail |
+
+GPA-ийн зөв тооцоолол:
+
+    (4 + 4 + 3 + 2 + 1 + 0) / 6 = 14 / 6
+
+Gemini анхны тестэд 15/6 гэж буруу тооцоолсон.
+Энэ нь үндсэн програмын алдаа биш, AI-ийн үүсгэсэн
+тестийн expected утгын алдаа юм.
+
+### 7.4. Нуугдсан алдаа
+
+Спецификацийн дагуу лабораторийн оноо 0-40 байна.
+Гэвч calc.py нь лабораторийн оноог 50 хүртэл зөвшөөрдөг.
+
+Gemini нь lab=40.01 болон lab=50 утгуудаар
+нэг үндсэн алдааг хоёр өөр тестээр илрүүлсэн.
+
+Үндсэн calc.py файлыг өөрчлөөгүй.
+
+### 7.5. Сайжруулалтын давталт
+
+Gemini-д анхны тестийн үр дүн, coverage болон
+алдааны ангиллыг өгч тестүүдийг сайжруулсан.
+
+- GPA-ийн expected утгыг зассан.
+- Бодит програмын алдаатай хоёр тестийг strict xfail болгосон.
+- Илүүдэл нөхцөлт илэрхийллийг хялбарчилсан.
+- Нэмэлт 18 boundary тестийн тохиолдол оруулсан.
+- Нэг давхардсан тест байгаа.
+- Зарим бутархай онооны нарийвчлал спецификацид
+  тодорхой бичигдээгүй тул босго утгын тайлбараар шалгасан.
+
+### 7.6. Before / After харьцуулалт
+
+| Үзүүлэлт | Before | After |
+|---|---:|---:|
+| Нийт тест | 80 | 98 |
+| Passed | 77 | 96 |
+| Failed | 3 | 0 |
+| Xfailed | 0 | 2 |
+| Line coverage | 100.0% | 100.0% |
+| Branch coverage | 100.0% | 100.0% |
+| AI-ийн буруу expected утга | 1 | 0 |
+
+Coverage анхнаасаа 100% байсан тул сайжруулалтын
+давталтаар coverage нэмэгдээгүй. Харин тестийн
+зөв байдал болон boundary шалгалтууд сайжирсан.
+
+### 7.7. Нотлох файлууд
+
+- prompts/ai2.md
+- tests_ai2/test_calc_ai2.py
+- results/ai2-before.py.txt
+- results/pytest-ai2-before.txt
+- results/pytest-ai2-after.txt
+- results/cov-ai2-before.json
+- results/cov-ai2-after.json
+- results/coverage-ai2-before.txt
+- results/coverage-ai2-after.txt
+

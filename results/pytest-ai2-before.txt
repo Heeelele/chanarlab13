@@ -1,0 +1,189 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-8.4.2, pluggy-1.7.0 -- /home/tuguldur/Lab13/lab13-autogen/venv/bin/python3
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /home/tuguldur/Lab13/lab13-autogen
+configfile: pyproject.toml
+plugins: platformdirs-4.15.1, cov-7.1.0, hypothesis-6.170.36
+collecting ... collected 80 items
+
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_valid_and_boundary_scores[90-A] PASSED [  1%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_valid_and_boundary_scores[95-A] PASSED [  2%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_valid_and_boundary_scores[100-A] PASSED [  3%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_valid_and_boundary_scores[80-B] PASSED [  5%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_valid_and_boundary_scores[85-B] PASSED [  6%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_valid_and_boundary_scores[89.99-B] PASSED [  7%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_valid_and_boundary_scores[70-C] PASSED [  8%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_valid_and_boundary_scores[75-C] PASSED [ 10%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_valid_and_boundary_scores[79.99-C] PASSED [ 11%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_valid_and_boundary_scores[60-D] PASSED [ 12%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_valid_and_boundary_scores[65-D] PASSED [ 13%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_valid_and_boundary_scores[69.99-D] PASSED [ 15%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_valid_and_boundary_scores[0-F] PASSED [ 16%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_valid_and_boundary_scores[30-F] PASSED [ 17%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_valid_and_boundary_scores[59.99-F] PASSED [ 18%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_out_of_range_raises_value_error[-100] PASSED [ 20%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_out_of_range_raises_value_error[-1] PASSED [ 21%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_out_of_range_raises_value_error[-0.01] PASSED [ 22%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_out_of_range_raises_value_error[100.01] PASSED [ 23%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_out_of_range_raises_value_error[101] PASSED [ 25%]
+tests_ai2/test_calc_ai2.py::TestLetterGrade::test_out_of_range_raises_value_error[150] PASSED [ 26%]
+tests_ai2/test_calc_ai2.py::TestGpa::test_normal_and_boundary_gpa[scores0-4.0] PASSED [ 27%]
+tests_ai2/test_calc_ai2.py::TestGpa::test_normal_and_boundary_gpa[scores1-3.0] PASSED [ 28%]
+tests_ai2/test_calc_ai2.py::TestGpa::test_normal_and_boundary_gpa[scores2-2.0] PASSED [ 30%]
+tests_ai2/test_calc_ai2.py::TestGpa::test_normal_and_boundary_gpa[scores3-1.0] PASSED [ 31%]
+tests_ai2/test_calc_ai2.py::TestGpa::test_normal_and_boundary_gpa[scores4-0.0] PASSED [ 32%]
+tests_ai2/test_calc_ai2.py::TestGpa::test_normal_and_boundary_gpa[scores5-2.0] PASSED [ 33%]
+tests_ai2/test_calc_ai2.py::TestGpa::test_normal_and_boundary_gpa[scores6-expected6] FAILED [ 35%]
+tests_ai2/test_calc_ai2.py::TestGpa::test_empty_or_invalid_scores_raises_value_error[invalid_scores0] PASSED [ 36%]
+tests_ai2/test_calc_ai2.py::TestGpa::test_empty_or_invalid_scores_raises_value_error[invalid_scores1] PASSED [ 37%]
+tests_ai2/test_calc_ai2.py::TestGpa::test_empty_or_invalid_scores_raises_value_error[invalid_scores2] PASSED [ 38%]
+tests_ai2/test_calc_ai2.py::TestGpa::test_empty_or_invalid_scores_raises_value_error[invalid_scores3] PASSED [ 40%]
+tests_ai2/test_calc_ai2.py::TestGpa::test_empty_or_invalid_scores_raises_value_error[invalid_scores4] PASSED [ 41%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[3.8-15-False-100] PASSED [ 42%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[4.0-20-False-100] PASSED [ 43%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[3.8-14-False-70] PASSED [ 45%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[3.8-12-False-70] PASSED [ 46%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[3.8-11-False-50] PASSED [ 47%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[4.0-0-False-50] PASSED [ 48%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[3.4-12-False-70] PASSED [ 50%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[3.79-15-False-70] PASSED [ 51%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[3.4-11-False-50] PASSED [ 52%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[3.6-3-False-50] PASSED [ 53%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[3.0-0-False-50] PASSED [ 55%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[3.0-12-False-50] PASSED [ 56%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[3.39-18-False-50] PASSED [ 57%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[0.0-0-False-0] PASSED [ 58%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[0.0-20-False-0] PASSED [ 60%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[2.99-18-False-0] PASSED [ 61%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[4.0-20-True-0] PASSED [ 62%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[3.5-15-True-0] PASSED [ 63%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[3.2-10-True-0] PASSED [ 65%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_valid_and_boundary_cases[2.0-10-True-0] PASSED [ 66%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_out_of_range_inputs_raise_value_error[-0.01-15-False] PASSED [ 67%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_out_of_range_inputs_raise_value_error[-1.0-10-False] PASSED [ 68%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_out_of_range_inputs_raise_value_error[4.01-15-False] PASSED [ 70%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_out_of_range_inputs_raise_value_error[5.0-15-False] PASSED [ 71%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_out_of_range_inputs_raise_value_error[3.5--1-False] PASSED [ 72%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_out_of_range_inputs_raise_value_error[4.0--0.5-True] PASSED [ 73%]
+tests_ai2/test_calc_ai2.py::TestScholarship::test_out_of_range_inputs_raise_value_error[-0.1--1-True] PASSED [ 75%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_normal_and_boundary_totals[0-0-0-0-0-0] PASSED [ 76%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_normal_and_boundary_totals[10-40-10-10-30-100] PASSED [ 77%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_normal_and_boundary_totals[5-20-5-5-15-50] PASSED [ 78%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_normal_and_boundary_totals[10-0-0-0-0-10] PASSED [ 80%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_normal_and_boundary_totals[0-40-0-0-0-40] PASSED [ 81%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_normal_and_boundary_totals[0-0-10-0-0-10] PASSED [ 82%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_normal_and_boundary_totals[0-0-0-10-0-10] PASSED [ 83%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_normal_and_boundary_totals[0-0-0-0-30-30] PASSED [ 85%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_normal_and_boundary_totals[7.5-32.5-8.0-9.0-25.5-82.5] PASSED [ 86%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_out_of_range_component_raises_value_error[-0.01-20-5-5-15] PASSED [ 87%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_out_of_range_component_raises_value_error[10.01-20-5-5-15] PASSED [ 88%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_out_of_range_component_raises_value_error[0--0.01-5-5-15] PASSED [ 90%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_out_of_range_component_raises_value_error[0-40.01-5-5-15] FAILED [ 91%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_out_of_range_component_raises_value_error[10-50-10-10-30] FAILED [ 92%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_out_of_range_component_raises_value_error[5-20--0.01-5-15] PASSED [ 93%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_out_of_range_component_raises_value_error[5-20-10.01-5-15] PASSED [ 95%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_out_of_range_component_raises_value_error[5-20-5--0.01-15] PASSED [ 96%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_out_of_range_component_raises_value_error[5-20-5-10.01-15] PASSED [ 97%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_out_of_range_component_raises_value_error[5-20-5-5--0.01] PASSED [ 98%]
+tests_ai2/test_calc_ai2.py::TestTotalScore::test_out_of_range_component_raises_value_error[5-20-5-5-30.01] PASSED [100%]
+
+=================================== FAILURES ===================================
+___________ TestGpa.test_normal_and_boundary_gpa[scores6-expected6] ____________
+
+self = <tests_ai2.test_calc_ai2.TestGpa object at 0x78739c50ee00>
+scores = [100, 90, 80, 70, 60, 0], expected = 2.5 ± 2.5e-06
+
+    @pytest.mark.parametrize(
+        ("scores", "expected"),
+        [
+            ([95], 4.0),
+            ([85], 3.0),
+            ([75], 2.0),
+            ([65], 1.0),
+            ([50], 0.0),
+            ([95, 85, 75, 65, 50], 2.0),
+            ([100, 90, 80, 70, 60, 0], pytest.approx(15 / 6)),
+        ],
+    )
+    def test_normal_and_boundary_gpa(self, scores, expected):
+>       assert calc.gpa(scores) == expected
+E       assert 2.3333333333333335 == 2.5 ± 2.5e-06
+E         
+E         comparison failed
+E         Obtained: 2.3333333333333335
+E         Expected: 2.5 ± 2.5e-06
+
+tests_ai2/test_calc_ai2.py:52: AssertionError
+_ TestTotalScore.test_out_of_range_component_raises_value_error[0-40.01-5-5-15] _
+
+self = <tests_ai2.test_calc_ai2.TestTotalScore object at 0x78739c26e510>
+att = 0, lab = 40.01, quiz1 = 5, quiz2 = 5, exam = 15
+
+    @pytest.mark.parametrize(
+        ("att", "lab", "quiz1", "quiz2", "exam"),
+        [
+            (-0.01, 20, 5, 5, 15),
+            (10.01, 20, 5, 5, 15),
+            (-0.01, 20, 5, 5, 15)[:-1] + (15,) if False else (0, -0.01, 5, 5, 15),
+            (0, 40.01, 5, 5, 15),
+            (10, 50, 10, 10, 30),
+            (5, 20, -0.01, 5, 15),
+            (5, 20, 10.01, 5, 15),
+            (5, 20, 5, -0.01, 15),
+            (5, 20, 5, 10.01, 15),
+            (5, 20, 5, 5, -0.01),
+            (5, 20, 5, 5, 30.01),
+        ],
+    )
+    def test_out_of_range_component_raises_value_error(
+        self, att, lab, quiz1, quiz2, exam
+    ):
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai2/test_calc_ai2.py:160: Failed
+_ TestTotalScore.test_out_of_range_component_raises_value_error[10-50-10-10-30] _
+
+self = <tests_ai2.test_calc_ai2.TestTotalScore object at 0x78739c3d57e0>
+att = 10, lab = 50, quiz1 = 10, quiz2 = 10, exam = 30
+
+    @pytest.mark.parametrize(
+        ("att", "lab", "quiz1", "quiz2", "exam"),
+        [
+            (-0.01, 20, 5, 5, 15),
+            (10.01, 20, 5, 5, 15),
+            (-0.01, 20, 5, 5, 15)[:-1] + (15,) if False else (0, -0.01, 5, 5, 15),
+            (0, 40.01, 5, 5, 15),
+            (10, 50, 10, 10, 30),
+            (5, 20, -0.01, 5, 15),
+            (5, 20, 10.01, 5, 15),
+            (5, 20, 5, -0.01, 15),
+            (5, 20, 5, 10.01, 15),
+            (5, 20, 5, 5, -0.01),
+            (5, 20, 5, 5, 30.01),
+        ],
+    )
+    def test_out_of_range_component_raises_value_error(
+        self, att, lab, quiz1, quiz2, exam
+    ):
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai2/test_calc_ai2.py:160: Failed
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.4-final-0 ________________
+
+Name      Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------
+calc.py      39      0     30      0   100%
+-----------------------------------------------------
+TOTAL        39      0     30      0   100%
+Coverage JSON written to file results/cov-ai2-before.json
+=========================== short test summary info ============================
+FAILED tests_ai2/test_calc_ai2.py::TestGpa::test_normal_and_boundary_gpa[scores6-expected6]
+FAILED tests_ai2/test_calc_ai2.py::TestTotalScore::test_out_of_range_component_raises_value_error[0-40.01-5-5-15]
+FAILED tests_ai2/test_calc_ai2.py::TestTotalScore::test_out_of_range_component_raises_value_error[10-50-10-10-30]
+========================= 3 failed, 77 passed in 0.38s =========================
