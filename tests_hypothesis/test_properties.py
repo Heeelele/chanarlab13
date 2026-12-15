@@ -1,6 +1,6 @@
 import pytest
 import calc
-from hypothesis import given, strategies as st
+from hypothesis import given, example, strategies as st
 
 
 # 1. Output set
@@ -117,6 +117,11 @@ def test_invalid_att(att, lab, quiz1, quiz2, exam):
 
 
 # 11. Invalid laboratory score
+@pytest.mark.xfail(
+    strict=True,
+    reason="Known bug: lab=41 does not raise ValueError"
+)
+@example(att=0, lab=41, quiz1=0, quiz2=0, exam=0)
 @given(
     att=st.integers(0, 10),
     lab=invalid_values(40),

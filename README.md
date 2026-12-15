@@ -153,3 +153,57 @@ Hypothesis нь спецификацид суурилсан
 - results/hypothesis-initial.txt
 - results/hypothesis-bug.txt
 
+
+### 5.5. B2 — Explicit example болон strict xfail
+
+Hypothesis-ийн илрүүлсэн сөрөг жишээг
+@example ашиглан тестэд хадгалсан.
+
+    @example(att=0, lab=41, quiz1=0, quiz2=0, exam=0)
+
+Мэдэгдэж байгаа алдааг
+@pytest.mark.xfail(strict=True)
+тэмдэглэгээгээр тэмдэглэсэн.
+
+strict=True нь алдаа засагдаж тухайн тест
+амжилттай болбол XPASS-ийг алдаа гэж үзнэ.
+
+calc.py эх кодыг өөрчлөөгүй.
+
+### 5.6. Hypothesis coverage
+
+| Үзүүлэлт | Үр дүн |
+|---|---|
+| Нийт тест | 14 |
+| Passed | 13 |
+| Xfailed | 1 |
+| Failed | 0 |
+| Хугацаа | 1.24 секунд |
+| Line coverage | 94.9% (37/39) |
+| Branch coverage | 93.3% (28/30) |
+| Хамрагдаагүй мөр | 47, 63 |
+| Нуугдсан алдаа | Илрүүлсэн |
+
+### 5.7. Pynguin болон Hypothesis харьцуулалт
+
+| Арга | Line coverage | Branch coverage | Алдаа илрүүлсэн |
+|---|---|---|---|
+| Pynguin | 97.4% | 96.7% | Үгүй |
+| Hypothesis | 94.9% | 93.3% | Тийм |
+
+Pynguin нь Hypothesis-ээс өндөр хамралттай
+боловч нуугдсан алдааг илрүүлээгүй.
+
+Hypothesis нь спецификацид суурилсан
+шинж чанараар лабораторийн онооны
+дээд хязгаарын алдааг илрүүлсэн.
+
+Иймээс coverage өндөр байх нь програмын
+зөв ажиллагааны бүрэн баталгаа биш юм.
+
+### 5.8. B2 туршилтын нотолгоо
+
+- results/pytest-hypothesis.txt
+- results/cov-hypothesis.json
+- results/coverage-hypothesis.txt
+
