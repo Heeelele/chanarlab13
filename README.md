@@ -207,3 +207,76 @@ Hypothesis нь спецификацид суурилсан
 - results/cov-hypothesis.json
 - results/coverage-hypothesis.txt
 
+
+## 6. Хэсэг C — AI-assisted test generation
+
+### 6.1. AI1 — ChatGPT
+
+- AI: ChatGPT
+- Model: GPT-6.2
+- Date: 2026-12-15
+- Prompt: prompts/ai1.md
+- Test: tests_ai1/test_calc_ai1.py
+
+### 6.2. AI1 Before/After үр дүн
+
+| Үзүүлэлт | Before | After |
+|---|---|---|
+| Нийт тест | 46 | 58 |
+| Passed | 45 | 56 |
+| Failed | 1 | 0 |
+| Xfailed | 0 | 2 |
+| Line coverage | 100.0% | 100.0% |
+| Branch coverage | 100.0% | 100.0% |
+| Хугацаа | 0.31 сек | 0.31 сек |
+
+### 6.3. Амжилтгүй тестийн ангилал
+
+| Тест | Алдаа | Ангилал | Арга хэмжээ |
+|---|---|---|---|
+| test_total_score_invalid[values3] | Line 109: DID NOT RAISE ValueError | Code bug | Strict xfail |
+| test_total_score_upper_bound_bug | Нийт оноо 101 болсон | Code bug | Strict xfail |
+
+AI hallucination илрээгүй.
+
+Спецификацид lab нь 0-40 хооронд байх
+ёстой боловч эх код 50 хүртэл зөвшөөрсөн.
+
+Энэ алдаанаас болж нийт оноо 100-аас
+хэтрэх боломжтой.
+
+Хоёр xfail нь хоёр өөр үндсэн алдаа биш,
+нэг алдааны хоёр өөр илрэл юм.
+
+### 6.4. AI1 сайжруулалтын давталт
+
+Анхны тест 100% line болон branch coverage
+гаргасан тул хамрагдаагүй мөр байгаагүй.
+
+Хоёр дахь prompt-оор дараах тестүүдийг нэмсэн:
+
+- Тэтгэлгийн кредитийн хязгаарын 5 тест
+- Бутархай онооны хязгаарын 6 тест
+- Нийт онооны invariant шалгах 1 тест
+
+Нийт 12 тест нэмэгдсэн.
+
+Coverage өөрчлөгдөөгүй боловч тестийн
+оролтын хамрах хүрээ өргөжсөн.
+
+### 6.5. Туршилтын хязгаарлалт
+
+ChatGPT нь өмнөх Hypothesis туршилтын
+үр дүнг мэдэж байсан учраас нуугдсан
+алдааг бие даан илрүүлсэн гэж үзэхгүй.
+
+### 6.6. AI1 туршилтын нотолгоо
+
+- prompts/ai1.md
+- results/pytest-ai1-before.txt
+- results/cov-ai1-before.json
+- results/coverage-ai1-before.txt
+- results/pytest-ai1-after.txt
+- results/cov-ai1-after.json
+- results/coverage-ai1-after.txt
+
