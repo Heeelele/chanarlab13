@@ -10,3 +10,6 @@ starter.zip
 .DS_Store
 .idea/
 .vscode/
+
+# Pynguin generated reports
+pynguin-report/
